@@ -1,0 +1,9 @@
+{
+  "python.defaultInterpreterPath": "/Users/ayushpandey/Codsoft/.venv/bin/python",
+  "python.analysis.extraPaths": [
+    "./Project-3"
+  ],
+  "python.analysis.typeCheckingMode": "basic",
+  "python.analysis.diagnosticMode": "workspace",
+  "python.languageServer": "Pylance"
+}
